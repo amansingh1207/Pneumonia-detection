@@ -64,7 +64,7 @@ def load_model(model_name: str, checkpoint_path, device) -> nn.Module:
         load_state_dict(strict=True) fails loudly if the architecture does not match the weights, so a wrong
         file can never be analysed silently. The dropout value is read from the saved settings; it has no
         effect in eval mode but keeps the rebuilt model identical to the trained one.
-        weights_only=False is required because the checkpoint also stores the settings dict (CLAUDE.md).
+        weights_only=False is required because the checkpoint also stores the settings dict.
     """
     ckpt = torch.load(checkpoint_path, map_location="cpu", weights_only=False)
     dropout = ckpt.get("extra", {}).get("dropout")

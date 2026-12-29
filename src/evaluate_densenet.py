@@ -89,7 +89,7 @@ def main() -> None:
     print("Evaluating run:", run, "| checkpoint:", ckpt_path)
     if not ckpt_path.exists():
         raise FileNotFoundError(f"Checkpoint not found: {ckpt_path}. Copy it from the team Drive folder or re-run Stage 2.2.")
-    ckpt = torch.load(ckpt_path, map_location="cpu", weights_only=False)  # dict with model_state + settings (CLAUDE.md)
+    ckpt = torch.load(ckpt_path, map_location="cpu", weights_only=False)  # dict with model_state + settings
     settings = ckpt["extra"]
 
     # 2. Rebuild the model and load the weights. Dropout is inactive in eval mode (predict() calls model.eval()).

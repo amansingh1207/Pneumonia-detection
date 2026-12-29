@@ -12,7 +12,7 @@ Steps:
 Tuning (issue #8): run this script a few times with different --lr / --batch-size / --epochs and a
 different --run-name. Every run adds a row to results/stage2_phaseB/tuning.csv. The best run is the one
 with the lowest validation loss. The test set is NOT evaluated here: it is used once, for the chosen
-model only, in Stage 2.3 (issue #9), so nothing is ever chosen on it (#21 row 8, CLAUDE.md).
+model only, in Stage 2.3 (issue #9), so nothing is ever chosen on it (#21 row 8).
 
 Run from the repo root (GPU recommended, e.g. Kaggle T4). The Phase A checkpoint must exist
 (python -m src.train_densenet); on Kaggle upload it from the team Drive folder or re-run Phase A first:
@@ -104,7 +104,7 @@ def main() -> None:
     phase_a_path = args.phase_a_checkpoint or args.checkpoint_dir / f"{MODEL_NAME}_phaseA_best.pth"
     if not phase_a_path.exists():
         raise FileNotFoundError(f"Phase A checkpoint not found: {phase_a_path}. Run python -m src.train_densenet first.")
-    # weights_only=False because the checkpoint also stores the settings dict (see CLAUDE.md).
+    # weights_only=False because the checkpoint also stores the settings dict.
     phase_a = torch.load(phase_a_path, map_location="cpu", weights_only=False)
     # pretrained=False: the weights come from the checkpoint, no need to download ImageNet again.
     model = DenseNet121Classifier(pretrained=False, dropout=args.dropout)

@@ -6,7 +6,7 @@ metrics CSV columns and the Grad-CAM layer names. Other files import from here a
 must never hardcode these values, so that all four stages stay consistent.
 
 The reasons behind the values are the final decisions in issue #21 (closing comment).
-Rule (CLAUDE.md): other stages may only ADD entries here (e.g. Ajit fills
+Rule: other stages may only ADD entries here (e.g. Ajit fills
 LAST_CONV_LAYER["densenet121"]); changing an existing value needs an issue first.
 """
 import os

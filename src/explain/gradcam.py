@@ -18,7 +18,7 @@ Which layer? GRADCAM_LAYER below. Grad-CAM is normally computed on the activatio
 of the network, because those are the features the classifier really receives (all >= 0):
     - custom_cnn:  "features.block5.relu2", the ReLU after the last convolution, 256 x 14 x 14.
       Note: src.config.LAST_CONV_LAYER["custom_cnn"] is "features.block5.conv2", the same convolution
-      BEFORE its BatchNorm and ReLU. Shared config values must not be changed without an issue (CLAUDE.md),
+      BEFORE its BatchNorm and ReLU. Shared config values must not be changed without an issue,
       so the post-ReLU choice is kept here in Stage 3's own file, and the report says which layer was used.
     - densenet121: "relu" from src.config.LAST_CONV_LAYER, the named post-ReLU module, 1024 x 7 x 7 (PR #24).
 

@@ -8,7 +8,7 @@ ChestX-Det dataset (adult chest X-rays from NIH ChestX-ray14) to segment 14 stru
 "Left Lung" and "Right Lung" outputs and join them into one lung mask. It was NOT trained on children, and our
 images are pediatric, so the masks must be checked by eye (results/stage3/lung_masks_*.png, issue #12).
 
-Mask format (#21 row 14, CLAUDE.md):
+Mask format (#21 row 14):
     {image_id}.png, 224 x 224, binary, 8-bit grayscale: 0 = not lung, 255 = lung
     (255 instead of 1 so the files can be opened and checked in any image viewer; load_mask() treats any
     value > 0 as lung, so 0/1 files would also work). One folder for all 5,856 images.
