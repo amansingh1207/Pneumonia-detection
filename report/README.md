@@ -1,6 +1,6 @@
 # Project report
 
-The assembled report is maintained in [the Team 3 Overleaf project](https://www.overleaf.com/project/6b02a18da5a3f1c8ad57832d/share#6f94ea97aa960a91dbba342c538e075b273f2f39a382a43c). This folder is the local source mirror and upload bundle for the Stage 4.5 report assembly.
+The assembled report is maintained in the team's Overleaf project. This folder is the local source mirror and upload bundle for the Stage 4.5 report assembly.
 
 ## Files
 
@@ -15,4 +15,4 @@ The assembled report is maintained in [the Team 3 Overleaf project](https://www.
 2. Keep the supplied `elcvia.sty` in the project root. It is part of the Overleaf template and is not duplicated in the upload bundle.
 3. Compile with pdfLaTeX and BibTeX. The document uses `graphicx`, `booktabs`, `amsmath`, `hyperref`, and `cleveref`.
 
-All reported experimental values are sourced from `results/` or `data/splits/`; each section identifies its source files in comments. The local workspace does not have a LaTeX compiler, so the latest PDF still needs to be compiled and reviewed in Overleaf.
+All reported experimental values are sourced from `results/` or `data/splits/`; each section identifies its source files in comments. The compiled report is [`project_report.pdf`](project_report.pdf).

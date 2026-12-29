@@ -4,6 +4,8 @@
 
 We trained CNNs to detect pneumonia in children's chest X-rays, then used Grad-CAM and lung segmentation to check *where* the models look: at the lungs, or at shortcuts such as text labels, markers and image borders.
 
+📄 **[Read the full project report (PDF, 15 pages)](report/project_report.pdf)**
+
 `PyTorch` · `DenseNet-121` · `Grad-CAM` · `Transfer learning` · `Medical imaging`
 
 ![Grad-CAM heatmaps focusing on text labels, timestamps and markers outside the lungs](results/stage3/shortcut_examples.png)
@@ -78,7 +80,7 @@ The easiest way to reproduce the explainability results is to run [`03_gradcam_m
 ├── kaggle/            # Kaggle runner for lung-masked training
 ├── data/splits/       # fixed train/val/test splits (images not included)
 ├── results/           # metrics, predictions and figures
-├── report/            # LaTeX source of the project report
+├── report/            # project report (PDF and LaTeX source)
 ├── tests/             # tests for the masked evaluation
 └── docs/              # detailed reproduction guide
 ```
@@ -102,6 +104,12 @@ The easiest way to reproduce the explainability results is to run [`03_gradcam_m
 | [Himanshu Kumar](https://github.com/Himanshu-86) | Lung-masked training, final evaluation, report assembly |
 
 This is my fork of the [original team repository](https://github.com/Abhishek-Singh-2008/Pneumonia-detection).
+
+## Project report
+
+[**Trustworthy Pneumonia Detection from Chest X-rays with Grad-CAM Validation**](report/project_report.pdf), by Abhishek Singh, Ajit Yadav, Aman Singh and Himanshu Kumar, 2026. I worked on Section 6, on Grad-CAM, lung masks and lung attention.
+
+*This is a course project report formatted with the ELCVIA journal template. It has not been submitted to or published in the journal.*
 
 ## References
 
