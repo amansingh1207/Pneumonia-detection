@@ -16,7 +16,13 @@ class BuildComparisonTableTests(unittest.TestCase):
             "auc": 0.90, "tn": 117, "fp": 117, "fn": 7, "tp": 383,
             "attention_in_lung": None,
         }])
+        # Stage 3 holds the attention of both unmasked models; the custom CNN value is copied into its Stage 1 row.
         stage3 = pd.DataFrame([{
+            "model": "custom_cnn", "data_setting": "unmasked", "split": "test",
+            "accuracy": 0.80, "precision": 0.76, "recall": 0.98, "f1": 0.86,
+            "auc": 0.90, "tn": 117, "fp": 117, "fn": 7, "tp": 383,
+            "attention_in_lung": 0.43,
+        }, {
             "model": "densenet121", "data_setting": "unmasked", "split": "test",
             "accuracy": 0.87, "precision": 0.83, "recall": 1.00, "f1": 0.91,
             "auc": 0.97, "tn": 156, "fp": 78, "fn": 1, "tp": 389,
@@ -36,8 +42,7 @@ class BuildComparisonTableTests(unittest.TestCase):
             list(zip(result["model"], result["data_setting"])),
             [("custom_cnn", "unmasked"), ("densenet121", "unmasked"), ("densenet121", "masked")],
         )
-        self.assertTrue(pd.isna(result.iloc[0]["attention_in_lung"]))
-        self.assertEqual(result["attention_in_lung"].iloc[1:].tolist(), [0.40, 0.60])
+        self.assertEqual(result["attention_in_lung"].tolist(), [0.43, 0.40, 0.60])
 
     def test_rejects_missing_attention_from_stage3(self):
         stage1 = pd.DataFrame([{
