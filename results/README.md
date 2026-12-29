@@ -1,7 +1,7 @@
 # results/
 
 Committed outputs of every stage. **The report takes all figures and numbers from here**, so the report always matches the repo.
-Model weights are not stored here; they're in the team Google Drive folder (see the main README).
+Model weights are not stored here; they're in the team Google Drive folder (see [docs/REPRODUCE.md](../docs/REPRODUCE.md#shared-files-google-drive)).
 
 ## Conventions
 - One metrics file per stage: `stageN_metrics.csv`, with the agreed columns (issue #21, row 8):
@@ -18,8 +18,8 @@ Model weights are not stored here; they're in the team Google Drive folder (see 
 | `stage1_metrics.csv` | `python -m src.train_baseline` | Custom CNN, val and test rows |
 | `stage1_baseline/` | `python -m src.train_baseline` | `history.csv`, `settings.json`, `val_predictions.csv`, `test_predictions.csv` (`image_id, label, prob_pneumonia, pred`), `training_curves.png`, `confusion_matrices.png`, `roc.png` |
 
-## Later stages
-| Path | Stage | Expected contents |
+## Stages 2–4
+| Path | Stage | Contents |
 |---|---|---|
 | `stage2_metrics.csv` | 2 (Ajit) | DenseNet-121 val/test rows + comparison table with the baseline |
 | `stage3/` | 3 (Aman) | Grad-CAM heatmaps, attention-metric table, shortcut examples |

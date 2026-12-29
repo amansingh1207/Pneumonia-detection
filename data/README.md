@@ -1,6 +1,6 @@
 # data/
 
-The dataset is **not** stored in Git (see the main README, "Dataset" and "Setup").
+The dataset is **not** stored in Git (see [docs/REPRODUCE.md](../docs/REPRODUCE.md) for setup).
 
 ## Where the images come from
 - **Kaggle (recommended):** attach the dataset `paultimothymooney/chest-xray-pneumonia`; nothing goes in this folder.

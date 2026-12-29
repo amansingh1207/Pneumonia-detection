@@ -2,6 +2,8 @@
 
 Detailed setup, commands and settings for every stage. For the project summary and results, see the [main README](../README.md).
 
+References such as `#21` or `PR #24` point to issues and pull requests in the [original team repository](https://github.com/Abhishek-Singh-2008/Pneumonia-detection).
+
 ## Setup and how to run
 
 **Framework:** PyTorch. **Where we run:** Kaggle notebooks (free GPU, dataset attaches directly). The same code runs on Colab or locally by pointing it at the data.
@@ -9,7 +11,7 @@ Detailed setup, commands and settings for every stage. For the project summary a
 ### On Kaggle (recommended)
 1. Create a new notebook, or upload one from `notebooks/`.
 2. **Add Input** → search `chest-xray-pneumonia` → add *Chest X-Ray Images (Pneumonia)* by Paul Mooney.
-3. Settings: turn **Internet on** (the first cell clones this repo). Turn a GPU on for training notebooks.
+3. Settings: turn **Internet on** (the first cell clones the original team repository). Turn a GPU on for training notebooks.
 4. Run All. The first cell clones the repo and the data root is found automatically.
 
 ### On Colab or locally
